@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Letter</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="letter.css">
+</head>
+
+<body>
+
+    <audio id="bgMusic" autoplay loop>
+        <source src="music/song.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="page">
+
+        <div class="top-bar">
+            <span>5 Months Together</span>
+            <span>Started on Feb 9th</span>
+        </div>
+
+        <div class="second-row">
+            <div class="main-photo">
+                <img src="images/main-photo1.png" alt="Main photo">
+            </div>
+
+            <div class="music-card">
+                <div class="disk" id="disk"></div>
+
+                <h3>Noi nay co em va anh &lt;3</h3>
+                <p id="musicStatus">now playing</p>
+
+                <button onclick="toggleMusic()" id="musicBtn">
+                    ⏸ Pause Music
+                </button>
+            </div>
+        </div>
+
+        <div class="letter-box">
+            <div class="letter-content">
+                <h2>♡ Our 5th Month ♡</h2>
+
+                <p>Dear iu dấu của emmm,</p>
+
+                <p>Nhanh thật anh nhỉ, thấm thoát đã 5 tháng trôi qua rùiii.</p>
+
+                <p>
+                    Em không biết chúng mình sẽ ở cạnh nhau bao lâu, cũng không biết gặp anh đến khi nào,
+                    không ai biết trước được điều gì nhưng đến hiện tại, em vẫn luôn cảm thấy rất hạnh phúc
+                    khi ở bên anh. Cảm ơn anh vì đã luôn ở bên em, kể cả khi đôi lúc chính em nhận ra rằng
+                    mình rất ngang ngược, dễ dỗi vô cớ, chắc là do được chiều quá đấy hehe. 
+                    Mong chúng mình sẽ có thật nhiều lần kỉ niệm nũaa, để nhiều nhiều lần nữa em có thể có lí do để làm quà cho ảnhhh.
+                </p>
+
+                <p>
+                    Mong ảnh có bất cứ khó khăn gì, hãy luôn kể cho em nghe, em sẽ luôn lắng nghe và chia sẻ
+                    cùng ảnh vượt quaa. Đừng giấu em điều gì mà anh thấy áp lực ạ, em hong thíc thế tí nào đâu.
+                    (Mà lỡ ảnh nói áp lực của ảnh là mình chắc em cũng hong bíc phải chia sẻ kỉu gì :>)
+                </p>
+
+                <p>
+                    Món quà nhỏ nhỏ này là dành cho anh, là kết quả của vài lúc trốn sếp làm thêm,
+                    là những buổi tối muộn tranh thủ làm. Thế mà ảnh còn nghĩ mình nhắn với bồ nhí đó, rồi là bỏ mặc ảnh nọ kia,
+                    phải cho ăn roi mới đượcc. Đâu có biết mình làm tất cả là cho ảnh đâuuuu.
+                </p>
+
+                <p>
+                    Em thấy mình hong có nhiều năng khiếu trong việc thiết kế và phối màu nhưng trang web này
+                    em cũng đã cố gắng làm hết sức. Mong rằng ảnh đừng cóa chê mìn, dự án ấp ủ gần 2 tuần rùi,
+                    đối với đứa ngứa mịng nhiều chuyện thì khó để giấu quá màaa.
+                </p>
+
+                <p>Hihi đến đây hếc rùi, nhớ lời em dặn nheee, iu anhhhh.</p>
+
+                <p class="signature">iu dấu của anhhh.</p>
+            </div>
+
+            <div class="heart-shape">♡</div>
+        </div>
+
+        <div class="memory-section">
+            <div class="memory-title">
+                <span>♡ Our little memories ♡</span>
+            </div>
+
+            <div class="carousel">
+                <button class="arrow left" onclick="scrollMemories(-1)">❮</button>
+
+                <div class="memory-row" id="memoryRow">
+                    <img src="images/thang1.jpg" alt="Memory 1">
+                    <img src="images/thang2.jpg" alt="Memory 2">
+                    <img src="images/thang3.jpg" alt="Memory 3">
+                    <img src="images/thang4.jpg" alt="Memory 4">
+                    <img src="images/thang5.jpg" alt="Memory 5">
+                    <img src="images/thang6.jpg" alt="Memory 6">
+                    <img src="images/anh1.jpg" alt="Memory 7">
+                    <img src="images/anh2.jpg" alt="Memory 8">
+                    <img src="images/anh3.jpg" alt="Memory 9">
+                    <img src="images/anh4.jpg" alt="Memory 10">
+                    <img src="images/anh5.jpg" alt="Memory 11">
+                    <img src="images/anh6.jpg" alt="Memory 12">
+                    <img src="images/anh7.jpg" alt="Memory 13">
+                    <img src="images/anh8.jpg" alt="Memory 14">
+                </div>
+
+                <button class="arrow right" onclick="scrollMemories(1)">❯</button>
+            </div>
+        </div>
+
+        <div class="buttons">
+            <button onclick="history.back()">Go back</button>
+            <button onclick="openGiftAnimation()">🎁 Open your surprise</button>
+        </div>
+
+    </div>
+
+    <!-- Popup hộp quà mở đầu -->
+    <div class="gift-popup" id="giftPopup">
+        <div class="gift-box" id="giftBox">🎁</div>
+    </div>
+
+    <!-- Game popup lớn -->
+    <div class="game-popup" id="gamePopup">
+        <div class="game-page">
+
+            <button class="game-back" onclick="closeGamePopup()">
+                ← Go Back
+            </button>
+
+            <h1>Pick your reward ♡</h1>
+            <p>Choose one gift box</p>
+
+            <div class="gift-grid">
+                <div class="gift" onclick="openReward('slap')">🎁</div>
+                <div class="gift" onclick="openReward('hug')">🎁</div>
+                <div class="gift" onclick="openReward('kiss')">🎁</div>
+                <div class="gift" onclick="openReward('me')">🎁</div>
+                <div class="gift" onclick="openReward('matcha')">🎁</div>
+                <div class="gift" onclick="openReward('cake')">🎁</div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Popup kết quả quà -->
+    <div class="popup" id="popup">
+        <div class="popup-content">
+            <button class="close-btn" onclick="closePopup()">×</button>
+
+            <h2 id="popupTitle"></h2>
+            <p id="popupText"></p>
+            <img id="popupImage" src="" alt="">
+        </div>
+    </div>
+
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <script src="letter.js"></script>
+
+</body>
+</html>
